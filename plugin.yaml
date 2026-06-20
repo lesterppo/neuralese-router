@@ -1,0 +1,8 @@
+name: neuralese-router
+version: "1.0.0"
+description: Neuralese task router — classifies delegate_task goals from 16D vectors without LLM tokens.
+author: Hermes Agent (Neuralese integration)
+hooks:
+  - pre_tool_call
+provides_hooks:
+  - pre_tool_call
